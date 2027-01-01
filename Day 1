@@ -1,0 +1,58 @@
+Day 1
+Introduction to Quantum Computing
+
+1. Classical Computing:
+
+- Classical computers use bits as their basic unit of information.
+- A bit works like a switch and can have only two values: 0 (OFF) or 1 (ON).
+- Classical computing faces challenges with certain problems whose computational requirements grow exponentially as the problem size increases.
+- Such problems can sometimes take months or decades to solve using classical approaches.
+
+Example application areas: Encryption, optimization, chemistry simulation and machine learning.
+
+2. Quantum Computing:
+
+- Quantum computers use qubits instead of classical bits.
+- A qubit can be in state |0> ,|1> , or a linear combination of both.
+- Quantum computing uses quantum mechanical properties to process information.
+
+3. Five Fundamental Concepts of Quantum Computing :
+
+   1. Superposition:
+
+          A qubit can exist in a linear combination of its computational basis states.
+               |ψ> = α|0> + β |1>
+   2. Quantum Gates:
+
+          Quantum gates are operations used to manipulate qubit states in quantum circuits. Multiple gates are arranged together to perform quantum computations.
+
+          Examples: Pauli-X, Hadamard (H) and CNOT gates.
+
+   3. Measurement:
+
+         - Measurement converts quantum information into a classical result.
+         - When measured in the computational basis, a qubit gives either 0 or 1.
+         - Its superposition collapses into the observed state.
+
+   4. Interference:
+
+         Quantum gates are arranged to control the interference of probability amplitudes.
+
+         - Constructive interference amplifies amplitudes.
+         - Destructive interference cancels amplitudes.
+
+         This helps quantum algorithms increase the probability of correct outcomes and suppress unwanted ones.
+
+    5. Entanglement
+
+          - Entanglement occurs when two or more qubits share a joint quantum state.
+          - Their measurement outcomes can be strongly correlated.
+          - Measuring one qubit can provide information about the correlated outcome of another.
+
+
+DAY 01 — 
+Key Understanding:
+
+Superposition represents quantum possibilities, gates manipulate qubits, measurement produces classical outcomes, 
+interference controls probability amplitudes, and entanglement creates quantum correlations.
+Together, these five concepts form the foundation of quantum computing.
