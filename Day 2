@@ -1,0 +1,49 @@
+Discovery vs Invention:
+
+Mathematics involves both discovering existing patterns and inventing new definitions, rules and structures to explore ideas.
+
+
+2. Infinite Series
+An infinite series is the sum of infinitely many terms.
+
+Example:
+    1+2+4+8+16+..........
+
+- Convergent: Approaches a finite value.
+- Divergent: Does not approach a finite value.
+
+
+3. Geometric Series
+A series where each term is obtained by multiplying the previous term by a constant ratio.
+
+   S=a+ ar+ ar**2+........
+
+For |r|<1:
+     S= a/(1-r)
+
+
+4. 2-adic Number System:
+
+A different mathematical system that measures distance using divisibility by powers of 2.
+- Higher powers of 2 mean closer to zero.
+- Numbers divisible by 2^n are increasingly close to zero.
+- It introduces a different understanding of convergence.
+
+
+5. A Surprising Result:
+
+        1+2+4+8+16+....= -1
+
+This series diverges in ordinary real-number arithmetic but converges to \(-1\) in the 2-adic number system.
+
+The partial sum is:
+    Sₙ= 2**(n+1)-1
+
+Its difference from -1 is 2**(n+1), which approaches zero in the 2-adic metric.
+
+Key Takeaways:
+- Mathematical results depend on definitions.
+- Convergence depends on the distance metric.
+- Different mathematical systems reveal unexpected relationships.
+- Mathematics is both creative and logical.
+- Inventing mathematics means exploring new ways to understand existing ideas.
